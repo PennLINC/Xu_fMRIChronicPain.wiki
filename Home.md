@@ -9,7 +9,7 @@ For these analyses, you will need the following software:
 
 To begin, download [**this GitHub repo**](https://github.com/PennBBL/Xu_fMRIChronicPain). Next, move the **spm12** and **BrainNet Viewer** folders into the `dependencies` folder. After you're done with these steps, open the script [**runALE.m**](https://github.com/PennBBL/Xu_fMRIChronicPain/blob/master/runALE.m) on MATLAB. This will be the script to run analyses.
 
-The first line, `curPath=genpath(pwd); addpath(curPath);` will add all dependencies into your main directory.
+The first line, `curPath=genpath(pwd); addpath(curPath);` will add all dependencies into your main directory. The next line, `cd ale` will put you in the [**ale**](https://github.com/PennLINC/Xu_fMRIChronicPain/tree/master/ale) folder so that you can begin your analyses.
 
 ## Conduct Meta-analysis  
 
@@ -17,7 +17,7 @@ The first line, `curPath=genpath(pwd); addpath(curPath);` will add all dependenc
 
 #### Read data
 
-To run the analyses, first make sure the coordinate data is read in to the spreadsheet by running the line `ale_inputCoords('data/aberrant_20200113.xls')`. This reads the coordinate data for the main analyses (aberrant activity) located in [**data/aberrant_20200113.xlsx**](https://github.com/PennBBL/Xu_fMRIChronicPain/blob/master/data/aberrant_20200113.xls) and converts it into a **.mat** format for analyses.
+To run the analyses, first make sure the coordinate data is read in to the spreadsheet by running the line `ale_inputCoords('data/aberrant_20200113.xls')`. This reads the coordinate data for the main analyses (aberrant activity) located in [**data/aberrant_20200113.xlsx**](https://github.com/PennLINC/Xu_fMRIChronicPain/blob/master/ale/data/aberrant_20200113.xls) and converts it into a **.mat** format for analyses. Next, run the line `ale_inputCoords('data/painCoords_20200113.xls');` to read the coordinate data for subset analyses of signed differences. This coordinate data is located in [**data/painCoord_20200113.xls**](https://github.com/PennLINC/Xu_fMRIChronicPain/blob/master/ale/data/painCoords_20200113.xls). 
 
 #### ROI-based analyses set up
 
